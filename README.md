@@ -1,1 +1,1 @@
-# RentoryDocuments
+# Rentory Privacy Policy
